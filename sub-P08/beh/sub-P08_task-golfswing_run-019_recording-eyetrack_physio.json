@@ -1,0 +1,19 @@
+{
+  "TaskName": "golfswing",
+  "SamplingFrequency": 113.7037,
+  "StartTime": 0.0,
+  "Manufacturer": "Pupil Labs",
+  "ManufacturersModelName": "Pupil Invisible",
+  "Columns": [
+    "gaze_x",
+    "gaze_y"
+  ],
+  "gaze_x": {
+    "Description": "Horizontal gaze coordinate in first-person view frame",
+    "Units": "px"
+  },
+  "gaze_y": {
+    "Description": "Vertical gaze coordinate in first-person view frame",
+    "Units": "px"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "swing_number": {
+    "Description": "Golf swing trial index within participant"
+  },
+  "swing_duration_s": {
+    "Description": "Annotated golf swing duration from start to end boundary",
+    "Units": "s"
+  },
+  "total_distance_m": {
+    "Description": "Total shot distance measured by optical launch monitor",
+    "Units": "m"
+  },
+  "carry_distance_m": {
+    "Description": "Carry distance measured by optical launch monitor",
+    "Units": "m"
+  },
+  "ball_speed_mps": {
+    "Description": "Ball launch speed",
+    "Units": "m/s"
+  },
+  "club_speed_mps": {
+    "Description": "Clubhead speed at impact",
+    "Units": "m/s"
+  },
+  "launch_angle_deg": {
+    "Description": "Vertical ball launch angle",
+    "Units": "deg"
+  },
+  "backspin_rpm": {
+    "Description": "Ball backspin rate",
+    "Units": "rpm"
+  },
+  "sidespin_rpm": {
+    "Description": "Ball sidespin rate",
+    "Units": "rpm"
+  }
+}

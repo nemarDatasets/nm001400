@@ -1,0 +1,41 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (sub-P01..sub-P24)"
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "height_cm": {
+    "Description": "Standing height",
+    "Units": "cm"
+  },
+  "body_mass_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  },
+  "handedness": {
+    "Description": "Dominant hand",
+    "Levels": {
+      "L": "Left",
+      "R": "Right"
+    }
+  },
+  "expertise_likert": {
+    "Description": "Self-reported golfing expertise on a 1-7 Likert scale"
+  },
+  "n_recordings": {
+    "Description": "Number of converted BIDS motion and eye-tracking recordings"
+  },
+  "duration_hours": {
+    "Description": "Total continuous sensor recording duration",
+    "Units": "h"
+  }
+}

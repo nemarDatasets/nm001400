@@ -1,0 +1,15 @@
+{
+  "TaskName": "golfswing",
+  "TaskDescription": "Golf swing execution captured with wearable 21-joint Perception Neuron Studio inertial motion capture.",
+  "SamplingFrequency": 96.0,
+  "SamplingFrequencyEffective": 88.2689,
+  "Manufacturer": "Noitom",
+  "ManufacturersModelName": "Perception Neuron Studio",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2.605674,
+  "TrackedPointsCount": 21,
+  "MotionChannelCount": 189,
+  "ORNTChannelCount": 63,
+  "POSChannelCount": 63,
+  "GYROChannelCount": 63
+}

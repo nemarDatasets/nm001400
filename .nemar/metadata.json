@@ -1,0 +1,156 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Minwoo Oh": {
+      "orcid": "0009-0004-3038-1251",
+      "affiliations": [
+        {
+          "name": "Gwangju Institute of Science and Technology"
+        }
+      ]
+    },
+    "Minwoo Seong": {
+      "orcid": "0009-0007-5847-9666",
+      "affiliations": [
+        {
+          "name": "https://ror.org/024kbgz78",
+          "identifier": "https://ror.org/024kbgz78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kangbeen Ko": {
+      "orcid": "0009-0006-5286-9842",
+      "affiliations": [
+        {
+          "name": "https://ror.org/024kbgz78",
+          "identifier": "https://ror.org/024kbgz78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Chaeyeon Lim": {
+      "orcid": "0009-0006-2334-8482",
+      "affiliations": [
+        {
+          "name": "https://ror.org/024kbgz78",
+          "identifier": "https://ror.org/024kbgz78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Gwangbin Kim": {
+      "orcid": "0000-0002-4512-1573",
+      "affiliations": [
+        {
+          "name": "https://ror.org/024kbgz78",
+          "identifier": "https://ror.org/024kbgz78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hyunjin Choi": {
+      "orcid": "0009-0005-9370-7703",
+      "affiliations": [
+        {
+          "name": "https://ror.org/024kbgz78",
+          "identifier": "https://ror.org/024kbgz78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Joseph DelPreto": {
+      "orcid": "0000-0001-8162-5317",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology"
+        }
+      ]
+    },
+    "Daniela Rus": {
+      "orcid": "0000-0001-5473-3566",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology"
+        }
+      ]
+    },
+    "SeungJun Kim": {
+      "orcid": "0000-0003-0470-2483",
+      "affiliations": [
+        {
+          "name": "https://ror.org/024kbgz78",
+          "identifier": "https://ror.org/024kbgz78",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/LCCLLW",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-08648-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001400",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001400",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis (sensor time-series subset)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "beh",
+    "motion"
+  ],
+  "resource_type_specific": "Neuroimaging Dataset",
+  "sizes": [
+    "917 MB (1558 files)"
+  ],
+  "formats": [
+    ".gz",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "MultiSenseGolf is a multimodal sensor dataset of golf swings from 24 golfers spanning beginner, intermediate, and professional skill levels. This BIDS conversion contains swing-level sensor time series: 21-joint full-body inertial motion capture, binocular gaze from a Pupil Invisible eye tracker, and optical launch monitor shot performance metrics. It supports analysis of swing biomechanics and shot outcomes across skill levels.",
+  "methods_description": "Full-body motion was recorded with a Perception Neuron inertial motion capture system (21 joints, 189 channels of Euler angles, root-relative positions, and angular velocities). Gaze was recorded with Pupil Invisible glasses during swings with active eye-tracking. Shot performance was measured with an optical launch monitor. Wall-clock timestamps and teaching license strings were scrubbed during de-identification.",
+  "keywords": [
+    {
+      "term": "golf swing"
+    },
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "inertial measurement unit"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "multimodal sensors"
+    },
+    {
+      "term": "shot performance"
+    },
+    {
+      "term": "sports biomechanics"
+    }
+  ],
+  "source_hash": "485ee03a4afa2a49350e8cb2ff96fe4c1f94118b8f10b2cdfd24c89535322119"
+}

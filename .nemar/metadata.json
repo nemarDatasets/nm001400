@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis (sensor time-series subset)",
+  "description": "MultiSenseGolf is a multimodal sensor dataset of golf swing motion and shot performance from 24 golfers spanning beginner, intermediate, and professional skill levels. This BIDS conversion contains the sensor time-series subset: 21-joint full-body inertial motion capture, Pupil Invisible binocular gaze data, and optical launch monitor shot metrics for 2791 swings (about 3.2 hours). Raw first-person videos and front-view RGB-D frames remain in the upstream Harvard Dataverse release.",
+  "methods_description": "Full-body motion was recorded with a Perception Neuron inertial motion capture system (21 joints, 189 channels of Euler angles, root-relative positions and angular velocities). Gaze was recorded with Pupil Invisible eye-tracking glasses, and shot performance metrics came from an optical launch monitor. Data were de-identified and converted to BIDS.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Minwoo Oh": {
       "orcid": "0009-0004-3038-1251",
@@ -87,6 +92,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "golf swing"
+    },
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "inertial measurement unit"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "multimodal sensors"
+    },
+    {
+      "term": "sports performance"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/LCCLLW",
@@ -109,15 +134,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis (sensor time-series subset)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "motion"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "917 MB (1558 files)"
   ],
@@ -126,31 +148,6 @@
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "MultiSenseGolf is a multimodal sensor dataset of golf swings from 24 golfers spanning beginner, intermediate, and professional skill levels. This BIDS conversion contains swing-level sensor time series: 21-joint full-body inertial motion capture, binocular gaze from a Pupil Invisible eye tracker, and optical launch monitor shot performance metrics. It supports analysis of swing biomechanics and shot outcomes across skill levels.",
-  "methods_description": "Full-body motion was recorded with a Perception Neuron inertial motion capture system (21 joints, 189 channels of Euler angles, root-relative positions, and angular velocities). Gaze was recorded with Pupil Invisible glasses during swings with active eye-tracking. Shot performance was measured with an optical launch monitor. Wall-clock timestamps and teaching license strings were scrubbed during de-identification.",
-  "keywords": [
-    {
-      "term": "golf swing"
-    },
-    {
-      "term": "motion capture"
-    },
-    {
-      "term": "inertial measurement unit"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "multimodal sensors"
-    },
-    {
-      "term": "shot performance"
-    },
-    {
-      "term": "sports biomechanics"
-    }
   ],
   "source_hash": "485ee03a4afa2a49350e8cb2ff96fe4c1f94118b8f10b2cdfd24c89535322119"
 }

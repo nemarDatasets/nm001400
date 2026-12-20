@@ -1,2 +1,4 @@
+1.0.1	2026-12-20
+  - Added exact sampling rates from sidecars, Events and File Organization sections; corrected recording counts (1557 motion + 1234 eye-tracking = 2791 recordings); LICENSE replaced with official NEMAR CC0-1.0 text.
 1.0.0	2026-12-15
   - Initial BIDS Motion and Eye-Tracking conversion (24 participants, 2791 recordings, 3.1981 hours) from Harvard Dataverse doi:10.7910/DVN/LCCLLW v4.0 (CC0-1.0).

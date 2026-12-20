@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis (sensor time-series subset)",
-  "description": "MultiSenseGolf is a multimodal sensor dataset of golf swing motion and shot performance from 24 golfers spanning beginner, intermediate, and professional skill levels. This BIDS conversion contains the sensor time-series subset: 21-joint full-body inertial motion capture, Pupil Invisible binocular gaze data, and optical launch monitor shot metrics for 2791 swings (about 3.2 hours). Raw first-person videos and front-view RGB-D frames remain in the upstream Harvard Dataverse release.",
-  "methods_description": "Full-body motion was recorded with a Perception Neuron inertial motion capture system (21 joints, 189 channels of Euler angles, root-relative positions and angular velocities). Gaze was recorded with Pupil Invisible eye-tracking glasses, and shot performance metrics came from an optical launch monitor. Data were de-identified and converted to BIDS.",
+  "description": "MultiSenseGolf is a multimodal sensor dataset of golf swings from 24 golfers of beginner, intermediate and professional skill. This BIDS conversion contains the sensor time-series subset: 21-joint full-body inertial motion capture, Pupil Invisible binocular gaze recordings, and optical launch monitor shot performance metrics for each swing. It supports analysis of swing motion, gaze behavior and shot outcomes.",
+  "methods_description": "Full-body motion was recorded with a Perception Neuron Studio inertial system (21 joints, nominal 96 Hz) as Euler angles, root-relative positions and angular velocities. Gaze was recorded with Pupil Invisible eye-tracking glasses, and shot metrics came from an optical launch monitor. Each swing is stored as a separate run.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -100,16 +100,16 @@
       "term": "motion capture"
     },
     {
-      "term": "inertial measurement unit"
+      "term": "inertial sensors"
     },
     {
       "term": "eye tracking"
     },
     {
-      "term": "multimodal sensors"
+      "term": "shot performance"
     },
     {
-      "term": "sports performance"
+      "term": "multimodal sensing"
     }
   ],
   "related_identifiers": [
@@ -149,5 +149,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "485ee03a4afa2a49350e8cb2ff96fe4c1f94118b8f10b2cdfd24c89535322119"
+  "source_hash": "c1ce4f50e90cda07a6532a5c03ef21664f93ae7aeceef8cfd3883879097a2da3"
 }

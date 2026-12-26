@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001400-blue)](https://doi.org/10.82901/nemar.nm001400)
+
 # MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis (sensor time-series subset)
 
 Upstream dataset: **MultiSenseGolf: A Multimodal Sensor-Based Dataset for Golf Swing Motion and Shot Performance Analysis** — Harvard Dataverse Version `4.0` (https://doi.org/10.7910/DVN/LCCLLW, `doi:10.7910/DVN/LCCLLW`, Licence: `CC0-1.0`).
